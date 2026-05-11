@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Thika Law Courts Appreciation System ⚖️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+<div id="start">
+
+    <h1>⚖️ Judiciary Attachment Appreciation System</h1>
+    <h3>Thika Law Courts – Court Departments</h3>
+
+    <input type="text" id="name" placeholder="Enter Name (Officer / Judge / Staff)">
+
+    <select id="role">
+        <option value="">-- Select Court Division --</option>
+
+        <option value="highcourt">High Court ⚖️</option>
+        <option value="civilcourt">Civil Court 🏛️</option>
+        <option value="probate">Probate Court 📜</option>
+        <option value="criminal">Criminal Court 🚔</option>
+        <option value="smallclaims">Small Claims Court 💼</option>
+        <option value="customercare">Customer Care Desk 🎧</option>
+        <option value="ict">ICT Officer 💻</option>
+
+        <option value="attachee">Fellow Attachee 🎓</option>
+        <option value="intern">Intern 🤝</option>
+        <option value="staff">Judiciary Staff 🌟</option>
+    </select>
+
+    <button onclick="openGift()">Generate Appreciation Letter 💌</button>
+
+</div>
+
+<div id="main" class="hidden">
+    <div id="letter"></div>
+</div>
+
+<audio id="bgMusic" loop>
+    <source src="song.mp3" type="audio/mp3">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
